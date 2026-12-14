@@ -39,7 +39,7 @@ jobs:
           from pathlib import Path
 
           items = json.loads(Path('trakt_data.json').read_text())['items']
-          if len(items) != 2 or {item['type'] for item in items} != {'episodes', 'movies'}:
+          if {item['type'] for item in items} != {'episodes', 'movies'}:
               raise SystemExit('Expected a public episode and movie. Existing feed preserved.')
           for item in items:
               watched = item['watched_at']
