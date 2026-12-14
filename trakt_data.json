@@ -3,24 +3,13 @@
   "items": [
     {
       "type": "episodes",
-      "title": "Lanterns",
-      "year": 2026,
-      "episode": "Pilot",
-      "season": 1,
-      "number": 1,
-      "watched_at": "2026-10-07",
-      "poster": "https://image.tmdb.org/t/p/w200/23JHczmoLS41U760uaBNKZ3mLst.jpg",
-      "date_precision": "day"
-    },
-    {
-      "type": "movies",
-      "title": "John Wick: Chapter 3 - Parabellum",
-      "year": 2019,
-      "episode": null,
-      "season": null,
-      "number": null,
-      "watched_at": "2026-12-07",
-      "poster": "https://image.tmdb.org/t/p/w200/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg",
+      "title": "South Park",
+      "year": 1997,
+      "episode": "Pinewood Derby",
+      "season": 13,
+      "number": 6,
+      "watched_at": "2026-12-14",
+      "poster": null,
       "date_precision": "day"
     }
   ]
